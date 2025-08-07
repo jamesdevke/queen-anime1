@@ -52,38 +52,27 @@ router.get('/', async (req, res) => {
                     let data = fs.readFileSync(__dirname + `/temp/${id}/creds.json`);
                     await delay(800);
                     let b64data = Buffer.from(data).toString('base64');
-                    let session = await Pair_Code_By_Mbuvi_Tech.sendMessage(Pair_Code_By_Mbuvi_Tech.user.id, { text: 'trashcore~' + b64data });
+                    let session = await Pair_Code_By_Mbuvi_Tech.sendMessage(Pair_Code_By_Mbuvi_Tech.user.id, { text: 'QUEEN-ANIME~' + b64data });
 
                     let Mbuvi_MD_TEXT = `
-        
-╔════════════════════◇
-║『 SESSION CONNECTED』
-║ ✨VolTah-XMD🔷
-║ ✨Giddy Tennor 🔷
-╚════════════════════╝
-
-
----
-
-╔════════════════════◇
-║『 YOU'VE CHOSEN VolTah XMD 』
-║ -Set the session ID in Heroku:
-║ - SESSION_ID: 
-╚════════════════════╝
-╔════════════════════◇
-║ 『••• _V𝗶𝘀𝗶𝘁 𝗙𝗼𝗿_H𝗲𝗹𝗽 •••』
-║❍ 𝐘𝐨𝐮𝐭𝐮𝐛𝐞: youtube.com/@giddynokia
-║❍ 𝐎𝐰𝐧𝐞𝐫: 254756182478
-║❍ 𝐑𝐞𝐩𝐨: https://github.com/Tennor-modz/Bellah-Xmd 
-║❍ 𝐖𝐚𝐆𝗿𝐨𝐮𝐩: https://chat.whatsapp.com/CzFlFQrkdzxFw0pxCBYM7H
-║❍ 𝐖𝐚𝐂𝐡𝐚𝐧𝐧𝐞𝐥: https://whatsapp.com/channel/0029VaPZWbY1iUxVVRIIOm0D
-║❍ 𝐈𝐧𝐬𝐭𝐚𝐠𝐫𝐚𝐦: _https://www.instagram.com/giddy_tennor_?igsh=YzZ0NDRoaXFxM2Zk
-║ ☬ ☬ ☬ ☬
-╚═════════════════════╝
-𒂀 Enjoy VolTah MD
-
-
----
+  🩸⃟༑🤴⃟𝐃𝐄𝐕✮⃝𝐉𝐀𝐌𝐄𝐒   
+┏━━━━━━━━━━━━━━━━┓    
+┃𝐁𝐎𝐓 𝐌𝐄𝐌𝐁𝐄𝐑𝐒𝐇𝐈𝐏
+┃𝐓𝐈𝐌𝐄 𝐓𝐎 𝐃𝐄𝐏𝐋𝐎𝐘 𝐘𝐎𝐔𝐑 𝐒𝐄𝐒𝐒𝐈𝐎𝐍  
+┃𝐏𝐎𝐖𝐄𝐑𝐄𝐃 𝐁𝐘 🩸⃟༑🤴⃟𝐃𝐄𝐕✮⃝𝐉𝐀𝐌𝐄𝐒
+┗━━━━━━━━━━━━━━━━━━━━━━━━
+┏━━━━━━━━━━━━━━━━━━━━━━
+┃ *𝐅𝐑𝐄𝐄 𝐂𝐎𝐃𝐈𝐍𝐆 𝐂𝐋𝐀𝐒𝐒*
+┗━━━━━━━━━━━━━━━━━━━━━━
+https://chat.whatsapp.com/KFBmQEBYJ210CGadxfxpXu?mode=ac_t
+┏━━━━━━━━━━━━━━━━━━━━━━━
+┃ *𝐎𝐔𝐑 𝐌𝐀𝐈𝐍 𝐂𝐇𝐀𝐍𝐍𝐄𝐋*
+┗━━━━━━━━━━━━━━━━━━━━━━━
+https://whatsapp.com/channel/0029VaogSY74IBhJWe8b472H
+┏━━━━━━━━━━━━━━━━━━━━━━━
+┃ *𝐇𝐀𝐂𝐊𝐈𝐍𝐆 𝐂𝐇𝐀𝐍𝐍𝐄𝐋*
+┗━━━━━━━━━━━━━━━━━━━━━━━━
+https://whatsapp.com/channel/0029VbAvTlFF6sn87Kjibf3W
 
 Don't Forget To Give Star⭐ To My Repo
 ______________________________`;
